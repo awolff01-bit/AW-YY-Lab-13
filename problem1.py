@@ -1,7 +1,7 @@
 from linked_list import first, rest, is_link, link
 
 def remove_duplicates(x):
-  '''
+  """
   takes in a linked list and looks repeating elements and returns a new linked list only containing unique elements
 
   >>> remove_duplicates(link(63,link(67,(link(27,link(25,link(63,link(8,'empty'))))))))
@@ -12,7 +12,7 @@ def remove_duplicates(x):
   [10, [20, [30, [40, 'empty]]]]
   >>> remove_duplicates('empty')
   'empty'
-  '''
+  """
   unique=[]
   while x!='empty':
     if first(x) not in unique:
