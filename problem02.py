@@ -9,3 +9,8 @@ def linked_to_list(x):
   >>> linked_to_list([5,[6,[7,[8,'empty']]]]
   [5, 6, 7, 8]
   """
+  result=[]
+  while x != 'empty':
+    result.append(first(x))
+    x=rest(x)
+  return result
